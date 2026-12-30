@@ -1,6 +1,7 @@
 {
   "id": "/cash-flow-build/",
   "name": "Cash Flow",
+  "lang": "en",
   "short_name": "Cash Flow",
   "start_url": "./",
   "scope": "./",

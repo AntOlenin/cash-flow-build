@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#10382f" />
@@ -9,11 +10,26 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <meta name="color-scheme" content="light" />
     <title>Cash Flow</title>
-    <script type="module" crossorigin src="./assets/index-23ocrE30.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DjPXYOI4.css">
+    <script type="module" crossorigin src="./assets/index-8FwX9lP7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BP2-yKxX.css">
   </head>
-  <body>
-    <main id="app"></main>
-  </body>
+<body>
+<header><div class="wrap top">
+<button class="logo" data-go="overview"><img src="./icons/icon-192.png" width="36" height="36" alt="">Cash Flow</button>
+<nav id="nav" aria-label="Sections"></nav>
+<button class="primary" data-act="upload"><i data-icon="upload"></i>Upload CSV</button>
+</div></header>
+<main class="wrap">
+<div class="head"><div class="title"><h1 id="page"></h1><button id="source" data-act="source"></button></div>
+<div class="controls"><div id="month"></div><button id="filter" data-act="filters"></button></div></div>
+<div id="active"></div>
+<div id="content"></div>
+<footer><span><i data-icon="lock"></i> Files are processed only in your browser</span><button data-act="source" id="fileName"></button></footer>
+</main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status"></div><div id="drag">Drop CSV to upload</div>
+<noscript>Enable JavaScript to use this application.</noscript>
+</body>
 </html>
