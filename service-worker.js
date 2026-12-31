@@ -1,6 +1,6 @@
 /* Generated with the exact asset list and content hashes of each release. */
-const version = '23b624dffe1ec6a31d7c1b0943eead4c8ed0473e8cbb5931b5dc8276a8a22e82';
-const files = [{"path":"assets/index-B_podiCU.js","integrity":"sha256-8tGgA/PVLHlceao0kymYe8PrhXukabjYVSu2WGZa1fo="},{"path":"assets/index-CQbi3gK7.css","integrity":"sha256-8BaivESPP/wyUiaeVltzem/6rxRSZ4eKeLJO4yMnjgc="},{"path":"icons/apple-touch-icon.png","integrity":"sha256-Z3AqHeBbZIjx2nhxR4YgcqGvxlnItErRqjwX31NdYkI="},{"path":"icons/icon-192.png","integrity":"sha256-YYaY8LyYN+if3XuBxS+v9uDDk6YWJbnimphMe2Y1eWc="},{"path":"icons/icon-512.png","integrity":"sha256-yzVTMA2OQgcGCVRYPS7Pl/FnM9OCYKwWasPnie8t6xU="},{"path":"index.html","integrity":"sha256-uRG2qWgrXFH3j6U3OnOUyS9M8AijV5JeT2atCxIu3dA="},{"path":"manifest.webmanifest","integrity":"sha256-1/XeWPH1zsWOQ/AIzzkP9zqTQqmz9FYBFTAxdtevpgE="}];
+const version = 'd10014f375517b3213ed3f67bf45fa3e8119fce5ef5b3e2eef0d45673b1d92d5';
+const files = [{"path":"assets/index-C6cSEUfH.css","integrity":"sha256-3YrgaAj8NOIyoBhEL5m4UqL50g0RHeuKuAXQehLRzrg="},{"path":"assets/index-Cg1d5PuG.js","integrity":"sha256-3oN+hl+p6x/VFrzsY+/bXWKtF4ecTBOlwCI3rwMaCcA="},{"path":"icons/apple-touch-icon.png","integrity":"sha256-Z3AqHeBbZIjx2nhxR4YgcqGvxlnItErRqjwX31NdYkI="},{"path":"icons/icon-192.png","integrity":"sha256-YYaY8LyYN+if3XuBxS+v9uDDk6YWJbnimphMe2Y1eWc="},{"path":"icons/icon-512.png","integrity":"sha256-yzVTMA2OQgcGCVRYPS7Pl/FnM9OCYKwWasPnie8t6xU="},{"path":"index.html","integrity":"sha256-OA44x06Ch9R0pRMyL3oY9GM+Cs6Bh65Zc1cmzZEJw1s="},{"path":"manifest.webmanifest","integrity":"sha256-vXAV7oM5V5xFfezIfK3B6fKjXod3Qf5qkF5gh3jiABE="}];
 
 const scope = new URL(self.registration.scope);
 const cachePrefix = `cash-flow-shell:${scope.href}:`;
